@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" fill="none">
+  <rect width="800" height="800" fill="#F5F1EA"/>
+  <ellipse cx="400" cy="635" rx="220" ry="34" fill="#E4DBCE"/>
+  <!-- Tall candle holder -->
+  <g>
+    <!-- Taper candle -->
+    <rect x="315" y="135" width="22" height="145" rx="4" fill="#FAF6EE" stroke="#E4DBCE" stroke-width="1.5"/>
+    <path d="M326 105 C332 118, 333 128, 326 134 C319 128, 320 118, 326 105 Z" fill="#D9822B"/>
+    <!-- Brass cup -->
+    <path d="M294 275 L358 275 L348 312 L304 312 Z" fill="#C89B4B" stroke="#A67D32" stroke-width="2"/>
+    <!-- Turned wood stem -->
+    <path d="M308 312 L344 312 C340 360, 355 390, 344 430 C334 468, 355 520, 368 595 L284 595 C297 520, 318 468, 308 430 C297 390, 312 360, 308 312 Z" fill="#8C5B3A"/>
+    <ellipse cx="326" cy="598" rx="52" ry="12" fill="#74492D"/>
+  </g>
+  <!-- Medium candle holder -->
+  <g>
+    <rect x="466" y="235" width="22" height="130" rx="4" fill="#FAF6EE" stroke="#E4DBCE" stroke-width="1.5"/>
+    <path d="M477 205 C483 218, 484 228, 477 234 C470 228, 471 218, 477 205 Z" fill="#D9822B"/>
+    <path d="M446 360 L508 360 L498 395 L456 395 Z" fill="#C89B4B" stroke="#A67D32" stroke-width="2"/>
+    <path d="M460 395 L494 395 C490 435, 504 470, 495 510 C488 542, 504 575, 514 612 L440 612 C450 575, 466 542, 459 510 C450 470, 464 435, 460 395 Z" fill="#9A6643"/>
+    <ellipse cx="477" cy="615" rx="46" ry="11" fill="#7B4E31"/>
+  </g>
+</svg>

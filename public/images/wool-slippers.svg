@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" fill="none">
+  <rect width="800" height="800" fill="#F5F1EA"/>
+  <ellipse cx="400" cy="600" rx="230" ry="38" fill="#E4DBCE"/>
+  <!-- Back Slipper -->
+  <g transform="translate(80,-35)">
+    <path d="M235 455 C230 390, 295 340, 385 340 C480 340, 560 395, 575 458 C582 488, 562 515, 520 518 L275 518 C242 518, 236 485, 235 455 Z" fill="#D9CFC1"/>
+    <path d="M250 498 L568 498 C565 514, 548 524, 518 526 L278 526 C255 526, 248 514, 250 498 Z" fill="#A67B5B"/>
+    <ellipse cx="335" cy="390" rx="68" ry="34" fill="#B9AD9D"/>
+  </g>
+  <!-- Front Slipper -->
+  <g transform="translate(-45,45)">
+    <path d="M225 465 C220 398, 288 345, 382 345 C485 345, 568 402, 582 468 C588 498, 566 526, 522 528 L268 528 C236 528, 226 495, 225 465 Z" fill="#EAE2D5" stroke="#CFC4B4" stroke-width="2"/>
+    <path d="M240 508 L575 508 C572 524, 554 534, 522 536 L272 536 C248 536, 240 524, 240 508 Z" fill="#9E6E4E"/>
+    <ellipse cx="328" cy="398" rx="70" ry="36" fill="#C4B6A4"/>
+    <path d="M275 405 C300 422, 358 422, 385 403" stroke="#A69887" stroke-width="3" stroke-linecap="round"/>
+    <path d="M405 352 C438 370, 468 400, 488 430" stroke="#DDD3C3" stroke-width="3" stroke-dasharray="6 6"/>
+  </g>
+</svg>
